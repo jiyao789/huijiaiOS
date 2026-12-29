@@ -21,10 +21,10 @@
 // static NSString *const ReleaseBaseURL = @"https://alpha.huichenghuijia.com/release";
 
 // Api测试环境
-static NSString *const BaseURL = @"http://http://120.25.165.230:8003/user";
-static NSString *const BaseApiURL = @"http://http://120.25.165.230:8003";
-static NSString *const HardwareBaseURL = @"http://http://120.25.165.230:8003/user/hardware";
-static NSString *const ReleaseBaseURL = @"http://http://120.25.165.230:8003/release";
+static NSString *const BaseURL = @"http://120.25.165.230:8003/user";
+static NSString *const BaseApiURL = @"http://120.25.165.230:8003";
+static NSString *const HardwareBaseURL = @"http://120.25.165.230:8003/user/hardware";
+static NSString *const ReleaseBaseURL = @"http://120.25.165.230:8003/release";
 
 // 后台测试环境
 //static NSString *const BaseURL = @"http://pre.fujuhaofang.com/user";
