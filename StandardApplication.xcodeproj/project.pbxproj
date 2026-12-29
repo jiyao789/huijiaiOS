@@ -386,8 +386,6 @@
 		03A93874273A4F0200DE4FD5 /* VersionUpdateView.m in Sources */ = {isa = PBXBuildFile; fileRef = 03A93873273A4F0200DE4FD5 /* VersionUpdateView.m */; };
 		03A93876273A4F0E00DE4FD5 /* VersionUpdateView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 03A93875273A4F0E00DE4FD5 /* VersionUpdateView.xib */; };
 		03A9B32F272AB0DC005A728E /* systeminfo.json in Resources */ = {isa = PBXBuildFile; fileRef = 03A9B32E272AB0DC005A728E /* systeminfo.json */; };
-		03BA20261118000200CEAEF2 /* user_agreement_summary.html in Resources */ = {isa = PBXBuildFile; fileRef = 03BA20261118000100CEAEF1 /* user_agreement_summary.html */; };
-		03BA20261118000400CEAEF4 /* privacy_policy_summary.html in Resources */ = {isa = PBXBuildFile; fileRef = 03BA20261118000300CEAEF3 /* privacy_policy_summary.html */; };
 		03AA5EAE2729491200D46694 /* RechargeRecodeTableViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 03AA5EAC2729491200D46694 /* RechargeRecodeTableViewCell.m */; };
 		03AA5EAF2729491200D46694 /* RechargeRecodeTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 03AA5EAD2729491200D46694 /* RechargeRecodeTableViewCell.xib */; };
 		03AF4DBE2CCB446A00D79638 /* RmtNewsTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 03AF4DBD2CCB446A00D79638 /* RmtNewsTableViewCell.xib */; };
@@ -412,13 +410,15 @@
 		03B91A542815257800CEAEF8 /* AppointSeeHouseView.m in Sources */ = {isa = PBXBuildFile; fileRef = 03B91A532815257800CEAEF8 /* AppointSeeHouseView.m */; };
 		03B91A562815258400CEAEF8 /* AppointSeeHouseView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 03B91A552815258400CEAEF8 /* AppointSeeHouseView.xib */; };
 		03B91A592815471300CEAEF8 /* PhoneInfoModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 03B91A582815471200CEAEF8 /* PhoneInfoModel.m */; };
-		03BA20261117000300CEAEF3 /* AgreementUpdateAlertView.m in Sources */ = {isa = PBXBuildFile; fileRef = 03BA20261117000200CEAEF2 /* AgreementUpdateAlertView.m */; };
 		03B91A5C2815524D00CEAEF8 /* ContractWarnView.m in Sources */ = {isa = PBXBuildFile; fileRef = 03B91A5B2815524D00CEAEF8 /* ContractWarnView.m */; };
 		03B91A5E2815525D00CEAEF8 /* ContractWarnView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 03B91A5D2815525D00CEAEF8 /* ContractWarnView.xib */; };
 		03B91A6128155BD300CEAEF8 /* NoticeShowView.m in Sources */ = {isa = PBXBuildFile; fileRef = 03B91A6028155BD300CEAEF8 /* NoticeShowView.m */; };
 		03B91A6328155BE000CEAEF8 /* NoticeShowView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 03B91A6228155BE000CEAEF8 /* NoticeShowView.xib */; };
 		03B91A6A2815641F00CEAEF8 /* OwnerWantViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 03B91A682815641F00CEAEF8 /* OwnerWantViewController.m */; };
 		03B91A6B2815641F00CEAEF8 /* OwnerWantViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 03B91A692815641F00CEAEF8 /* OwnerWantViewController.xib */; };
+		03BA20261117000300CEAEF3 /* AgreementUpdateAlertView.m in Sources */ = {isa = PBXBuildFile; fileRef = 03BA20261117000200CEAEF2 /* AgreementUpdateAlertView.m */; };
+		03BA20261118000200CEAEF2 /* user_agreement_summary.html in Resources */ = {isa = PBXBuildFile; fileRef = 03BA20261118000100CEAEF1 /* user_agreement_summary.html */; };
+		03BA20261118000400CEAEF4 /* privacy_policy_summary.html in Resources */ = {isa = PBXBuildFile; fileRef = 03BA20261118000300CEAEF3 /* privacy_policy_summary.html */; };
 		03BA85D02818F3F8000BB3CF /* RoomTypeCollectionViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 03BA85CE2818F3F8000BB3CF /* RoomTypeCollectionViewCell.m */; };
 		03BA85D12818F3F8000BB3CF /* RoomTypeCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 03BA85CF2818F3F8000BB3CF /* RoomTypeCollectionViewCell.xib */; };
 		03BB5F1B275A1DC000ED0C94 /* question.json in Resources */ = {isa = PBXBuildFile; fileRef = 03BB5F1A275A1DC000ED0C94 /* question.json */; };
@@ -1302,8 +1302,6 @@
 		03A93873273A4F0200DE4FD5 /* VersionUpdateView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = VersionUpdateView.m; sourceTree = "<group>"; };
 		03A93875273A4F0E00DE4FD5 /* VersionUpdateView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = VersionUpdateView.xib; sourceTree = "<group>"; };
 		03A9B32E272AB0DC005A728E /* systeminfo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = systeminfo.json; sourceTree = "<group>"; };
-		03BA20261118000100CEAEF1 /* user_agreement_summary.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = user_agreement_summary.html; sourceTree = "<group>"; };
-		03BA20261118000300CEAEF3 /* privacy_policy_summary.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = privacy_policy_summary.html; sourceTree = "<group>"; };
 		03AA5EAB2729491200D46694 /* RechargeRecodeTableViewCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RechargeRecodeTableViewCell.h; sourceTree = "<group>"; };
 		03AA5EAC2729491200D46694 /* RechargeRecodeTableViewCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RechargeRecodeTableViewCell.m; sourceTree = "<group>"; };
 		03AA5EAD2729491200D46694 /* RechargeRecodeTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = RechargeRecodeTableViewCell.xib; sourceTree = "<group>"; };
@@ -1342,8 +1340,6 @@
 		03B91A552815258400CEAEF8 /* AppointSeeHouseView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AppointSeeHouseView.xib; sourceTree = "<group>"; };
 		03B91A572815471200CEAEF8 /* PhoneInfoModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PhoneInfoModel.h; sourceTree = "<group>"; };
 		03B91A582815471200CEAEF8 /* PhoneInfoModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PhoneInfoModel.m; sourceTree = "<group>"; };
-		03BA20261117000100CEAEF1 /* AgreementUpdateAlertView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AgreementUpdateAlertView.h; sourceTree = "<group>"; };
-		03BA20261117000200CEAEF2 /* AgreementUpdateAlertView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AgreementUpdateAlertView.m; sourceTree = "<group>"; };
 		03B91A5A2815524D00CEAEF8 /* ContractWarnView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ContractWarnView.h; sourceTree = "<group>"; };
 		03B91A5B2815524D00CEAEF8 /* ContractWarnView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ContractWarnView.m; sourceTree = "<group>"; };
 		03B91A5D2815525D00CEAEF8 /* ContractWarnView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ContractWarnView.xib; sourceTree = "<group>"; };
@@ -1353,6 +1349,10 @@
 		03B91A672815641F00CEAEF8 /* OwnerWantViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OwnerWantViewController.h; sourceTree = "<group>"; };
 		03B91A682815641F00CEAEF8 /* OwnerWantViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OwnerWantViewController.m; sourceTree = "<group>"; };
 		03B91A692815641F00CEAEF8 /* OwnerWantViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = OwnerWantViewController.xib; sourceTree = "<group>"; };
+		03BA20261117000100CEAEF1 /* AgreementUpdateAlertView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AgreementUpdateAlertView.h; sourceTree = "<group>"; };
+		03BA20261117000200CEAEF2 /* AgreementUpdateAlertView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AgreementUpdateAlertView.m; sourceTree = "<group>"; };
+		03BA20261118000100CEAEF1 /* user_agreement_summary.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = user_agreement_summary.html; sourceTree = "<group>"; };
+		03BA20261118000300CEAEF3 /* privacy_policy_summary.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = privacy_policy_summary.html; sourceTree = "<group>"; };
 		03BA85CD2818F3F8000BB3CF /* RoomTypeCollectionViewCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RoomTypeCollectionViewCell.h; sourceTree = "<group>"; };
 		03BA85CE2818F3F8000BB3CF /* RoomTypeCollectionViewCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RoomTypeCollectionViewCell.m; sourceTree = "<group>"; };
 		03BA85CF2818F3F8000BB3CF /* RoomTypeCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = RoomTypeCollectionViewCell.xib; sourceTree = "<group>"; };
@@ -4060,13 +4060,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-StandardApplication/Pods-StandardApplication-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-StandardApplication/Pods-StandardApplication-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -4103,13 +4099,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-StandardApplication/Pods-StandardApplication-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-StandardApplication/Pods-StandardApplication-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -4711,9 +4703,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				MARKETING_VERSION = 3.1.10;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
@@ -4877,9 +4867,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				MARKETING_VERSION = 3.1.10;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
