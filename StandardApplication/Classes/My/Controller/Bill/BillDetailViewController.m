@@ -32,6 +32,7 @@
 @property (assign, nonatomic) NSInteger isCloudPayment;   // 云缴费支付切换 1 关闭 2 打开
 @property (strong, nonatomic) NSString *merOrderDate;    // 拉起收银台时间
 @property (strong, nonatomic) NSString *pay_sn;    // 支付编号
+@property (strong, nonatomic) UILabel *payDisabledTipLab;
 @end
 
 @implementation BillDetailViewController
@@ -102,6 +103,37 @@
     } else {
         float total = (_billDetailModel.total - _billDetailModel.income) / 100;
         _amountLab.text = [NSString stringWithFormat:@"¥%.2f",total];
+    }
+    [self updatePayButtonState];
+}
+
+- (void)updatePayButtonState
+{
+    BOOL disabled = (_b_id > 0 && _billDetailModel && [_billDetailModel isPayDisabled]);
+    NSString *reason = disabled ? [_billDetailModel payDisabledReasonText] : @"";
+    UIButton *payBtn = nil;
+    for (UIView *subview in _footerView.subviews) {
+        if ([subview isKindOfClass:[UIButton class]]) {
+            payBtn = (UIButton *)subview;
+            [payBtn setTitle:(disabled ? @"不可支付" : @"去支付") forState:UIControlStateNormal];
+            payBtn.alpha = disabled ? 0.45f : 1.0f;
+        }
+    }
+    if (disabled && reason.length > 0) {
+        CGFloat tipY = payBtn ? MAX(0, CGRectGetMinY(payBtn.frame) - 26) : 158;
+        if (!_payDisabledTipLab) {
+            _payDisabledTipLab = [[UILabel alloc] initWithFrame:CGRectMake(16, tipY, SCREEN_WIDTH - 32, 20)];
+            _payDisabledTipLab.font = [UIFont systemFontOfSize:12.0f];
+            _payDisabledTipLab.textColor = [UIColor colorWithHexString:@"#E78E28"];
+            _payDisabledTipLab.textAlignment = NSTextAlignmentCenter;
+            [_footerView addSubview:_payDisabledTipLab];
+        } else {
+            _payDisabledTipLab.frame = CGRectMake(16, tipY, SCREEN_WIDTH - 32, 20);
+        }
+        _payDisabledTipLab.text = reason;
+        _payDisabledTipLab.hidden = NO;
+    } else if (_payDisabledTipLab) {
+        _payDisabledTipLab.hidden = YES;
     }
 }
 
@@ -205,6 +237,13 @@
 
 - (IBAction)payBtnClick:(id)sender
 {
+    if (_b_id > 0 && _billDetailModel && [_billDetailModel isPayDisabled]) {
+        NSString *reason = [_billDetailModel payDisabledReasonText];
+        if (reason.length > 0) {
+            [MBProgressHUD showMessag:reason toView:self.view];
+        }
+        return;
+    }
     if (_b_id > 0) {
         if (_isCloudPayment == 2) {
             [self cloudPayCostInfo:@{@"bill_id":@(_b_id),@"device_type":_selectPayMethod == 1 ? @(8) : @(5)} urlStr:cloudPayCost_cloudPay_payURL];

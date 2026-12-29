@@ -41,6 +41,12 @@ NS_ASSUME_NONNULL_BEGIN
 @property (assign, nonatomic) NSInteger payed;
 @property (retain, nonatomic) NSString *invoice_url;
 @property (strong, nonatomic) UnitModel *unit;
+@property (assign, nonatomic) NSInteger cancel_status;
+@property (assign, nonatomic) NSInteger pay_disabled;
+@property (retain, nonatomic) NSString *pay_disabled_reason;
+
+- (BOOL)isPayDisabled;
+- (NSString *)payDisabledReasonText;
 @end
 
 NS_ASSUME_NONNULL_END

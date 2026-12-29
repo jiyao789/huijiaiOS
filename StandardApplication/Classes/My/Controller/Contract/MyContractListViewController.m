@@ -88,6 +88,7 @@
     vc.end_date = model.end_date;
     vc.contract_id = model.number;
     vc.contractStatus = model.status;
+    vc.cancel_status = model.cancel_status;
     vc.webUrl = IsNilOrNull(model.viewpdf_url) ? @"" : model.viewpdf_url;
     [self.navigationController pushViewController:vc animated:YES];
 }

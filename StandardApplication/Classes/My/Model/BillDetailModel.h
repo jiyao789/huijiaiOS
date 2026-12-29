@@ -48,6 +48,12 @@ NS_ASSUME_NONNULL_BEGIN
 @property (retain, nonatomic) NSString *bill_date;
 @property (retain, nonatomic) NSString *income_date;
 ///是否逾期 0 否 1是
+@property (assign, nonatomic) NSInteger cancel_status;
+@property (assign, nonatomic) NSInteger pay_disabled;
+@property (retain, nonatomic) NSString *pay_disabled_reason;
+
+- (BOOL)isPayDisabled;
+- (NSString *)payDisabledReasonText;
 @property (assign, nonatomic) NSInteger overdue;
 ///是否收款 0 否 1 是
 @property (assign, nonatomic) NSInteger payed;

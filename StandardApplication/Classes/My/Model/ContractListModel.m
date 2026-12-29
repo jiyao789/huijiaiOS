@@ -23,6 +23,12 @@
 
 - (NSString *)statusString
 {
+    if (_cancel_status == 1) {
+        return @"撤销审批中";
+    }
+    if (_cancel_status == 2) {
+        return @"已撤销";
+    }
     NSString *statusStr = @"";
     switch (_status) {
         case 0:
@@ -57,6 +63,12 @@
 
 - (UIColor *)statusColor
 {
+    if (_cancel_status == 1) {
+        return [UIColor colorWithHexString:@"#E78E28"];
+    }
+    if (_cancel_status == 2) {
+        return [UIColor colorWithHexString:@"#B7B7B7"];
+    }
     UIColor *statusColorStr;
     switch (_status) {
         case 0:

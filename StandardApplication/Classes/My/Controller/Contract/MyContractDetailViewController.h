@@ -17,6 +17,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, assign) NSInteger cid;
 @property (nonatomic, strong) NSString *contract_id;
 @property (nonatomic, assign) NSInteger contractStatus;
+@property (nonatomic, assign) NSInteger cancel_status;
 @property (strong, nonatomic) NSString *webUrl;
 @property (strong, nonatomic) NSString *end_date;
 @end

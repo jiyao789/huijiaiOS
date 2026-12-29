@@ -37,7 +37,10 @@
     [self.view addSubview:self.myWebView];
     [self.view addSubview:self.progressView];
     
-    if (_contractStatus == 2) {
+    if (_cancel_status == 1 || _cancel_status == 2) {
+        _bottomViewLayoutHeight.constant = 0;
+        _bottomView.hidden = YES;
+    } else if (_contractStatus == 2) {
         _bottomViewLayoutHeight.constant = TABBAR_HEIGHT + 30;
         _bottomView.hidden = NO;
         _surrenderBtn.hidden = NO;

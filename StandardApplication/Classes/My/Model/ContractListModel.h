@@ -31,6 +31,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (assign, nonatomic) CGFloat rental;
 @property (strong, nonatomic) NSString *rentalString;
 @property (assign, nonatomic) NSInteger status;
+@property (assign, nonatomic) NSInteger cancel_status;
 @property (strong, nonatomic) NSString *statusString;
 @property (strong, nonatomic) UIColor *statusColor;
 @property (retain, nonatomic) NSString *viewpdf_url;
